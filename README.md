@@ -31,7 +31,7 @@
 @article{Chernoknijniy2026,
   title   = {The Birth of Time before the Big Bang: Inert State, the First
              Density Shift, and the First Causal Relations},
-  author  = {Chernoknijniy, E. V.},
+  author  = {Chernoknijniy, Evgenii Valerievich},
   year    = {2026},
   version = {10.3},
   doi     = {10.5281/zenodo.23604397},
