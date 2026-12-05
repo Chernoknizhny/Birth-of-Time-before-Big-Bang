@@ -17,21 +17,33 @@ decoherence (>= 158 orders of separation).
 
 | File | Description |
 | --- | --- |
-| `Birth-of-Time_v10.3_EN.pdf` | English version (main, Layer 1) |
-| `Birth-of-Time_v10.3_RU.pdf` | Russian version |
-| `scripts/figure1_EN_v2.py` | Reproduces Fig. 1 (decoherence channels, EN numbering) |
-| `scripts/T1_recalc.py` | Recalculation of the testable quantities (Secs. 6, 7.3) |
+| `The Birth of Time Before the Big Bang_EN.pdf` | English version (main, Layer 1) |
+| `Рождение-времени-до-Большого-взрыва_v10.3_RU.pdf` | Russian version |
+| `figure1_EN_v2.py` | Reproduces Fig. 1 (decoherence channels, EN numbering) |
+| `T1_recalc.py` | Recalculation of the testable quantities (Secs. 6, 7.3) |
 
 ## Reproducing Fig. 1
 
 ```bash
 pip install matplotlib numpy
-python scripts/figure1_EN_v2.py
+python figure1_EN_v2.py
 # -> Fig1_decoherence_channels_EN_v2.png
 ```
 
 Numerical inputs are stated in the script header; every value cross-checks
 Sec. 7.3 and Table 2 of the paper.
+
+## Recalculating the testable quantities
+
+```bash
+python T1_recalc.py
+# -> prints computed vs paper values, each marked PASS/FAIL
+```
+
+Checks: Planck units, rho_Lambda, n_ev, Gamma(eta=1), eta_max,
+the DSW de Sitter channel (eq. 9), S_dS and the identity
+rho_Pl/rho_Lambda = (8/3)*S_dS. The Rindler rate is a stated
+literature value (DSW eq. 3.34).
 
 ## Version history
 
