@@ -1,7 +1,7 @@
 # The Birth of Time before the Big Bang
 ## Рождение времени до Большого взрыва
 
-**Автор:** E. V. Chernoknizhny (Evgeny Chernoknizhny), Independent Researcher
+**Автор:** E. V. Chernoknijniy (Evgeny Chernoknizhny), Independent Researcher
 **ORCID:** [0009-0007-2558-9172](https://orcid.org/0009-0007-2558-9172)
 
 ## О работе
@@ -28,10 +28,10 @@
 
 ## Цитирование
 
-@article{Chernoknizhny2026,
+@article{Chernoknijniy2026,
   title   = {The Birth of Time before the Big Bang: Inert State, the First
              Density Shift, and the First Causal Relations},
-  author  = {Chernoknizhny, E. V.},
+  author  = {Chernoknijniy, E. V.},
   year    = {2026},
   version = {10.3},
   doi     = {10.5281/zenodo.23604397},
