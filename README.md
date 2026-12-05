@@ -55,4 +55,5 @@ If you use this work, cite the Zenodo record (DOI: 10.5281/zenodo.23604397).
 
 ## License
 
-Paper: CC BY 4.0. Code: MIT.
+Paper (EN/RU PDFs): CC BY 4.0 — see `LICENSE-PAPER.txt`.
+Code (`figure1_EN_v2.py`, `T1_recalc.py`): MIT — see `LICENSE`.
