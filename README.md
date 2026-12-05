@@ -52,7 +52,7 @@
 - `README.md` — описание проекта
 - `LICENSE` — лицензия CC BY 4.0
 - `.gitignore`
-- `Рождение времени до Большого взрыва 10_3_RU.pdf` — текущая версия статьи
+- `Birth-of-Time_v10.3_RU.pdf` — текущая версия статьи
 - `archive/Chernoknizhny_Birth-of-Time_v10_0_Submission.pdf` — исходная подача
 
 ## Комментарии
