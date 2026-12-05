@@ -1,0 +1,9 @@
+The paper "The Birth of Time Before the Big Bang" (v10.3, EN and RU PDFs)
+is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+Author: E. V. Chernoknijniy
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+Zenodo record: https://doi.org/10.5281/zenodo.23604397
+
+The MIT License (LICENSE) in this repository applies to the code
+(figure1_EN_v2.py, T1_recalc.py) only.
