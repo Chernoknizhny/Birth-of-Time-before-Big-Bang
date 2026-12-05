@@ -1,7 +1,7 @@
 # The Birth of Time before the Big Bang
 ## Рождение времени до Большого взрыва
 
-**Автор:** E. V. Chernoknijniy (Evgenii Chernoknijniy), Independent Researcher
+**Автор:** E. V. Chernoknijniy (Evgenii Valerievich Chernoknijniy), Independent Researcher;
 **ORCID:** [0009-0007-2558-9172](https://orcid.org/0009-0007-2558-9172)
 
 ## О работе
